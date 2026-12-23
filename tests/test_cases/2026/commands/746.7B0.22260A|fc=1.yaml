@@ -1,11 +1,11 @@
 command_id: 746.7B0.22260A|fc=1
 test_cases:
 - expected_values:
-    ETRON_TRON_OUTSIDE_T_SYSTEM: 0
+    ETRON_TRON_OUTSIDE_T_SYSTEM: 9
   response: 7B00562260A005A
 - expected_values:
-    ETRON_TRON_OUTSIDE_T_SYSTEM: 0
+    ETRON_TRON_OUTSIDE_T_SYSTEM: 24.9
   response: 7B00562260A00F9
 - expected_values:
-    ETRON_TRON_OUTSIDE_T_SYSTEM: 0.5
+    ETRON_TRON_OUTSIDE_T_SYSTEM: 36.8
   response: 7B00562260A0170
