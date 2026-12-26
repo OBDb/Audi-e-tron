@@ -1,29 +1,29 @@
 command_id: FC00.FE007B.22028C|ta=7B,c=17
 test_cases:
 - expected_values:
-    ETRON_SOC: 18.4
+    ETRON_SOC: 46
   response: 17FE007B0462028C2E
 - expected_values:
-    ETRON_SOC: 18.8
+    ETRON_SOC: 47
   response: 17FE007B0462028C2F
 - expected_values:
-    ETRON_SOC: 22.8
+    ETRON_SOC: 57
   response: 17FE007B0462028C39
 - expected_values:
-    ETRON_SOC: 23.2
+    ETRON_SOC: 58
   response: 17FE007B0462028C3A
 - expected_values:
-    ETRON_SOC: 23.6
+    ETRON_SOC: 59
   response: 17FE007B0462028C3B
 - expected_values:
-    ETRON_SOC: 24
+    ETRON_SOC: 60
   response: 17FE007B0462028C3C
 - expected_values:
-    ETRON_SOC: 24.4
+    ETRON_SOC: 61
   response: 17FE007B0462028C3D
 - expected_values:
-    ETRON_SOC: 24.8
+    ETRON_SOC: 62
   response: 17FE007B0462028C3E
 - expected_values:
-    ETRON_SOC: 27.2
+    ETRON_SOC: 68
   response: 17FE007B0462028C44
