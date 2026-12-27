@@ -1,8 +1,8 @@
 command_id: FC00.FE007B.22028C|ta=7B,c=17
 test_cases:
 - expected_values:
-    ETRON_SOC: 18.4
+    ETRON_SOC: 46
   response: 17FE007B0462028C2E
 - expected_values:
-    ETRON_SOC: 30.8
+    ETRON_SOC: 77
   response: 17FE007B0462028C4D
